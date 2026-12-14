@@ -6,15 +6,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/aryanraj7370/LEETCODE_SOLUTIONS/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/aryanraj7370/LEETCODE_SOLUTIONS/tree/master/0009-palindrome-number) |
+| [0204-count-primes](https://github.com/aryanraj7370/LEETCODE_SOLUTIONS/tree/master/0204-count-primes) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/aryanraj7370/LEETCODE_SOLUTIONS/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/aryanraj7370/LEETCODE_SOLUTIONS/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Array
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/aryanraj7370/LEETCODE_SOLUTIONS/tree/master/0204-count-primes) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/aryanraj7370/LEETCODE_SOLUTIONS/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/aryanraj7370/LEETCODE_SOLUTIONS/tree/master/0204-count-primes) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/aryanraj7370/LEETCODE_SOLUTIONS/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Euclidean Algorithm
 |  |
@@ -24,4 +27,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/aryanraj7370/LEETCODE_SOLUTIONS/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/aryanraj7370/LEETCODE_SOLUTIONS/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/aryanraj7370/LEETCODE_SOLUTIONS/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/aryanraj7370/LEETCODE_SOLUTIONS/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/aryanraj7370/LEETCODE_SOLUTIONS/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
